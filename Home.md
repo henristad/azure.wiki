@@ -1,3 +1,3 @@
 Welcome to the azure wiki!
 
-This is a teste page.
+This is a test page.
