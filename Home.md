@@ -1,3 +1,3 @@
 Welcome to the azure wiki!
 
-This is a tutorial page.
+This is a teste page.
